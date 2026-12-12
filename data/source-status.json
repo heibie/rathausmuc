@@ -1,26 +1,26 @@
 {
-    "generated_at": "2026-12-06T00:00:01+01:00",
+    "generated_at": "2026-12-13T00:00:02+01:00",
     "sources": {
         "stadtrat": {
             "status": "manual",
             "local_updated": "2026-05-21",
             "detail": "Kein automatischer Änderungscheck möglich (keine Live-API, kein fester Turnus). Turnus: bei Nachrücken/Rücktritt (nicht zeitbasiert)",
             "method": "heuristic",
-            "checked_at": "2026-12-06T00:00:01+01:00"
+            "checked_at": "2026-12-13T00:00:02+01:00"
         },
         "bezirksausschuesse": {
             "status": "manual",
             "local_updated": "2026-05-09",
             "detail": "Kein automatischer Änderungscheck möglich (keine Live-API, kein fester Turnus). Turnus: bei Nachrücken/Rücktritt (nicht zeitbasiert)",
             "method": "heuristic",
-            "checked_at": "2026-12-06T00:00:01+01:00"
+            "checked_at": "2026-12-13T00:00:02+01:00"
         },
         "bezirke-geo": {
             "status": "changed",
-            "source_modified": "2026-12-05T06:45:06.974052",
+            "source_modified": "2026-12-12T06:45:07.676239",
             "detail": "Quelle wurde seit letzter Prüfung aktualisiert (laut resource last_modified/created).",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-09"
         },
         "bezirke-bevoelkerung": {
@@ -28,7 +28,7 @@
             "source_modified": "2026-08-03T12:27:37.770641",
             "detail": "Laut Portal zuletzt geändert am 2026-08-03T12:27:37.770641 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-09"
         },
         "motorisierungsgrad": {
@@ -36,7 +36,7 @@
             "source_modified": "2026-05-22T14:06:12.502404",
             "detail": "Laut Portal zuletzt geändert am 2026-05-22T14:06:12.502404 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "durchschnittsalter": {
@@ -44,21 +44,22 @@
             "source_modified": "2026-05-22T14:51:25.879548",
             "detail": "Laut Portal zuletzt geändert am 2026-05-22T14:51:25.879548 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "einpersonenhaushalte": {
             "status": "unknown",
             "detail": "CKAN-Abruf fehlgeschlagen (keine Antwort).",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "altersgruppen": {
-            "status": "unknown",
-            "detail": "CKAN-Abruf fehlgeschlagen (keine Antwort).",
+            "status": "ok",
+            "source_modified": "2026-05-22T14:34:51.880565",
+            "detail": "Laut Portal zuletzt geändert am 2026-05-22T14:34:51.880565 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "bevoelkerungsanteil": {
@@ -66,14 +67,14 @@
             "source_modified": "2026-05-22T14:42:26.184399",
             "detail": "Laut Portal zuletzt geändert am 2026-05-22T14:42:26.184399 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "bevoelkerungsdichte": {
             "status": "unknown",
             "detail": "CKAN-Abruf fehlgeschlagen (keine Antwort).",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "flaechennutzung": {
@@ -81,15 +82,14 @@
             "source_modified": "2026-05-22T13:56:32.100759",
             "detail": "Laut Portal zuletzt geändert am 2026-05-22T13:56:32.100759 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "erstzulassung-pkw": {
-            "status": "ok",
-            "source_modified": "2026-05-22T14:05:44.585201",
-            "detail": "Laut Portal zuletzt geändert am 2026-05-22T14:05:44.585201 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
+            "status": "unknown",
+            "detail": "CKAN-Abruf fehlgeschlagen (keine Antwort).",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         },
         "ueberalterungsquotient": {
@@ -97,7 +97,7 @@
             "source_modified": "2026-05-22T15:19:00.691902",
             "detail": "Laut Portal zuletzt geändert am 2026-05-22T15:19:00.691902 (resource last_modified/created), keine Änderung seit letzter Prüfung.",
             "method": "ckan",
-            "checked_at": "2026-12-06T00:00:01+01:00",
+            "checked_at": "2026-12-13T00:00:02+01:00",
             "local_updated": "2026-05-10"
         }
     }
